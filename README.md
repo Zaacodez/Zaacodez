@@ -84,9 +84,9 @@ Bilingual (English & Bahasa Indonesia) job application workspace combining struc
     <img height="165" alt="Zaacodez GitHub Statistics" src="https://github-readme-stats.vercel.app/api?username=Zaacodez&show_icons=true&hide_border=true&bg_color=FFFFFF&title_color=0F172A&text_color=475569&icon_color=2563EB" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Zaacodez&layout=compact&hide_border=true&bg_color=0D1117&title_color=E2E8F0&text_color=94A3B8" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Zaacodez&layout=compact&hide_border=true&bg_color=FFFFFF&title_color=0F172A&text_color=475569" />
-    <img height="165" alt="Zaacodez Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Zaacodez&layout=compact&hide_border=true&bg_color=FFFFFF&title_color=0F172A&text_color=475569" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Zaacodez&layout=compact&langs_count=6&hide_border=true&bg_color=0D1117&title_color=E2E8F0&text_color=94A3B8" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Zaacodez&layout=compact&langs_count=6&hide_border=true&bg_color=FFFFFF&title_color=0F172A&text_color=475569" />
+    <img height="165" alt="Zaacodez Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Zaacodez&layout=compact&langs_count=6&hide_border=true&bg_color=FFFFFF&title_color=0F172A&text_color=475569" />
   </picture>
 </p>
 
